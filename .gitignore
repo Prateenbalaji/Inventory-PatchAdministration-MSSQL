@@ -1,0 +1,10 @@
+# build output
+bin/
+obj/
+*.user
+.vs/
+
+# never commit run artefacts or saved credentials
+*.dat
+*_preview_*.html
+RunLogs/
