@@ -70,6 +70,8 @@ A Windows desktop tool that lets SQL Server DBAs **patch many SQL Server instanc
 
 ## Quick start
 
+The step-by-step guide is in **[USAGE.md](USAGE.md)**. In short:
+
 1. Clone and build:
    ```powershell
    dotnet build -c Release
